@@ -4,13 +4,13 @@ year: 2021
 repo: cursi36__Kalibrot
 url: https://github.com/cursi36/Kalibrot
 commit: 235ddf8
-paper: Kalibrot: A Simple-To-Use Matlab Package for Robot Kinematic Calibration
+paper: "Kalibrot: A Simple-To-Use Matlab Package for Robot Kinematic Calibration"
 languages: MATLAB (run with GNU Octave 8.4)
 ros: none
 upstream_docker: none
 replication_files: CLAUDE.md, Dockerfile, .dockerignore, docker/run_demo.sh, docker/patch_octave.py, docker/run_kuka_real.m, docker/run_sim_tests.m, docker/shims/{optimoptions,mse,sgtitle}.m
 base_image: ubuntu:24.04
-gpu_required: no
+gpu_required: "no"
 data: bundled (RealRobotsData KUKA LBR iiwa 14, 63500 Vicon samples; simulated tests/*.mat)
 demo: Octave runs the bundled 3R/Stanford/KUKA simulated calibrations (pinv+qp) and calibrates the real KUKA iiwa dataset (80/20 split), comparing per-axis MSE with Table II of the paper
 run_command: docker build --progress=plain -t osrr/cursi36__kalibrot:demo . && docker run --rm --name osrr_kalibrot osrr/cursi36__kalibrot:demo
@@ -20,7 +20,7 @@ fixes: Octave instead of MATLAB; quadprog from octave-optim plus optimoptions/ms
 image_size: 977 MB
 build_minutes: 1
 work_minutes: 60
-date: 2026-12-06
+date: "2026-12-06"
 ---
 
 ## Summary
