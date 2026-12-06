@@ -120,7 +120,8 @@ recovers the true DH much better than pinv. Without bounds, pinv drifts into equ
 ## How to reproduce
 
 ```
-cd /data/ecervera/OSRR/IROS/2021/repos/cursi36__Kalibrot
+git clone -b osrr-replication https://github.com/OpenSourceRoboticsRepos/cursi36__Kalibrot.git
+cd cursi36__Kalibrot
 docker build --progress=plain -t osrr/cursi36__kalibrot:demo .
 docker run --rm --name osrr_kalibrot osrr/cursi36__kalibrot:demo                 # 3R + Stanford sims + real KUKA, ~30 min
 docker run --rm -e SKIP_SIM=1 osrr/cursi36__kalibrot:demo                        # real KUKA only, ~15 min
