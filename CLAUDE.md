@@ -51,3 +51,10 @@ docker run --rm --name osrr_kalibrot osrr/cursi36__kalibrot:demo
   1e3, so converged runs keep iterating to MaxIter; the demo caps MaxIter and reports the
   iteration at which the best cost was reached.
 - Octave is slow here (~4 ms per point per iteration for a 7-DOF arm), hence the caps.
+
+<!-- osrr-prebuilt-image -->
+- Prebuilt image (instead of building): the fork's GitHub Actions workflow (`.github/workflows/osrr-docker.yml`)
+  builds this Dockerfile on every push to `osrr-replication` and publishes it as a public package (linux/amd64):
+  `docker pull ghcr.io/opensourceroboticsrepos/cursi36__kalibrot:demo`
+  `docker tag ghcr.io/opensourceroboticsrepos/cursi36__kalibrot:demo osrr/cursi36__kalibrot:demo`
+  then use the same `docker run` command as above. The demo itself still runs locally (data/GPU as noted above).
